@@ -1,1 +1,1 @@
-Welcome to the watch API wiki!
+Welcome to the watch core graphics API wiki!
