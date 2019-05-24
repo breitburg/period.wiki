@@ -1,4 +1,4 @@
-[Home]()  
+[Home](home)  
 
 **Interface**  
 [Alerts](alerts)  
