@@ -20,7 +20,7 @@ device = Device()
 
 while True:
     with Canvas(device) as draw:
-        draw.alert(text='An error has occurred', icon='error', progress_bar=True, duration=5, font=draw.text_font)
+        draw.alert(text='An error has occurred', icon=icons.get('error'), progress_bar=True, duration=5, font=draw.text_font)
 ```
 
 Code execution result:
