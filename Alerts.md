@@ -20,9 +20,9 @@ device = Device()
 
 while True:
     with Canvas(device) as draw:
-        draw.alert(text='An error has occurred', icon=icons.get('error'), progress_bar=True, duration=5, font=draw.text_font)
+        draw.alert(icon=icons.get('smile'), text='Hello, world!', progress_bar=True, duration=5, font=draw.text_font)
 ```
 
 Code execution result:
 
-![Alert Screencast](https://ketsu8.ru/resources/alert.gif)
+![Alert Screencast](https://ketsu8.ru/resources/helloworld-alert.gif)
