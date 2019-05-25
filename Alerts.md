@@ -25,4 +25,4 @@ while True:
 
 Code execution result:
 
-![Alert Screencast](https://ketsu8.ru/resources/alert_screencast.gif)
+![Alert Screencast](https://ketsu8.ru/resources/alert.gif)
