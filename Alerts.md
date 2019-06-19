@@ -20,7 +20,11 @@ device = Device()
 
 while True:
     with Canvas(device) as draw:
-        draw.alert(icon=icons.get('smile'), text='Hello, world!', progress_bar=True, duration=5, font=draw.text_font)
+        draw.alert(icon=icons.get('smile'),
+                   text='Hello, world!',
+                   progress_bar=True,
+                   duration=5,
+                   font=draw.text_font)
 ```
 
 Code execution result:
