@@ -26,7 +26,3 @@ while True:
                    duration=5,
                    font=draw.text_font)
 ```
-
-Code execution result:
-
-![Alert Screencast](https://ketsu8.ru/resources/helloworld-alert.gif)
