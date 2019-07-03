@@ -26,3 +26,7 @@ while True:
                    duration=5,
                    font=draw.text_font)
 ```
+
+Running the code:
+
+![](http://g.recordit.co/xxTbur4VOO.gif)
