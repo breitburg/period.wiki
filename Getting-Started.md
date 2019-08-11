@@ -1,13 +1,13 @@
 1. Let\`s import `tiny` library
 
 ```python
-import tiny
+import minute
 ```
 
 2. Define a function that will be called when the application starts
 
 ```python
-@tiny.on_start
+@minute.on_start
 def on_start():
     pass
 ```
@@ -15,7 +15,7 @@ def on_start():
 3. Define a function that will be called on every frame update
 
 ```python
-@tiny.on_update
+@minute.on_update
 def on_frame():
     pass
 ```
@@ -24,7 +24,7 @@ def on_frame():
 
 ```python
 if __name__ == '__main__':
-    tiny.run_app()
+    minute.run_app()
 ```
 
 5. Enjoy!
