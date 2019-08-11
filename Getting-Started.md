@@ -1,4 +1,4 @@
-1. Let\`s import `tiny` library
+1. Let\`s import `minute` library
 
 ```python
 import minute
