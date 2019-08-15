@@ -15,7 +15,7 @@ def on_start():
 3. Define a function that will be called on every frame update
 
 ```python
-@minute.on_update
+@minute.on_tick
 def on_frame():
     pass
 ```
