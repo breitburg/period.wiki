@@ -3,7 +3,7 @@ To use global variables in the code, use the `minute.globals` module:
 ```python
 minute.globals.var1 = 'Hello, '
 minute.globals.var2 = 'world'
-minute.globals.var3 = minute.global.var1 + minute.global.var2
+minute.globals.var3 = minute.globals.var1 + minute.globals.var2
 ```
 
 Like that:
