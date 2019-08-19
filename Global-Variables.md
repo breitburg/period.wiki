@@ -1,25 +1,25 @@
-To use global variables in the code, use the `minute.globals` module:
+To use global variables in the code, use the `period.public` module:
 
 ```python
-minute.globals.var1 = 'Hello, '
-minute.globals.var2 = 'world'
-minute.globals.var3 = minute.globals.var1 + minute.globals.var2
+period.public.var1 = 'Hello, '
+period.public.var2 = 'world'
+period.public.var3 = period.public.var1 + period.public.var2
 ```
 
 Like that:
 
 ```python
-import minute
+import period
 
-@minute.on_start
+@period.on_start
 def on_load():
   # Init code here...
-  minute.globals.username = 'Debil'
+  period.public.username = 'Debil'
 
-@minute.on_tick
+@period.on_tick
 def on_frame():
-  minute.graphics.alert(text=minute.globals.username)
+  period.graphics.alert(text=period.public.username)
 
 if __name__ == '__main__':
-  minute.run_app()
+  period.run_app()
 ```
