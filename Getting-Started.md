@@ -1,13 +1,13 @@
-1. Let\`s import `minute` library
+1. Let\`s import `period` library
 
 ```python
-import minute
+import period
 ```
 
 2. Define a function that will be called when the application starts
 
 ```python
-@minute.on_start
+@period.on_start
 def on_start():
     pass
 ```
@@ -15,7 +15,7 @@ def on_start():
 3. Define a function that will be called on every frame update
 
 ```python
-@minute.on_tick
+@period.on_tick
 def on_frame():
     pass
 ```
@@ -24,7 +24,7 @@ def on_frame():
 
 ```python
 if __name__ == '__main__':
-    minute.run_app()
+    period.run_app()
 ```
 
 5. Enjoy!
