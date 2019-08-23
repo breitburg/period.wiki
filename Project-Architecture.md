@@ -17,7 +17,6 @@ Configuration file (`package.json`) of project contains all information about yo
   "name":"hello_world",
   "author":"Professional programmer",
   "version":"1.0.0",
-  "displayName":"hello_world",
   "uuid":"11caff838c296a4958cfacba99402296",
   "sdkVersion":"1",
   "keywords":[
@@ -26,11 +25,9 @@ Configuration file (`package.json`) of project contains all information about yo
   "watchapp":{
     "watchface":false
   },
-  "resources":{
-    "media":[
+  "resources":[
 
-    ]
-  },
+  ],
   "dependencies":{
     
   }
