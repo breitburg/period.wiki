@@ -19,7 +19,4 @@ def on_load():
 @period.on_tick
 def on_frame():
   period.graphics.alert(text=period.public.username)
-
-if __name__ == '__main__':
-  period.run_app()
 ```
