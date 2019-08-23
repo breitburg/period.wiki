@@ -1,3 +1,5 @@
+## Delay
+
 The `period.core.util` module has `delay()` method. It has only one argument - wait time.
 
 ```python
