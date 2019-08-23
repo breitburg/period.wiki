@@ -12,7 +12,7 @@ Now supported features:
 To create new empty project use `new-project` command line argument. And as a second argument define project name:
 
 ```console
-$ period new-project (name)
+$ period create (name)
 ```
 
 ### Running Project
