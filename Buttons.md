@@ -24,7 +24,4 @@ def on_start():
 def on_tick():
   text = 'pressed' if period.button.center in period.button.get_pressed() else 'not pressed'
   period.draw.text(xy=(0, 0), text=text, fill=True)
-
-if __name__ == '__main__':
-  period.run_app()
 ```
