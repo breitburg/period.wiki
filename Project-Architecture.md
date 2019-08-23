@@ -1,6 +1,6 @@
 In the **0.0.4** release we introduce project architecture. This is a description about file structure and other things.
 
-First of all you need to create new project. Follow the instructions at [Command Line Tool](Command-Line-Tool) wiki page.
+First of all you need to create new project. Follow the instructions at [Command Line Tool](Command-Line-Tool#creating-project) wiki page.
 
 Sample project architecture looks like this:
 - `package.json`  - Project configuration file. Contains all properties of your project includes name, description and dependencies.
