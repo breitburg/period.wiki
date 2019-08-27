@@ -14,21 +14,21 @@ Configuration file (`package.json`) of project contains all information about yo
 
 ```json
 {
-  "name":"hello_world",
-  "author":"Professional programmer",
-  "version":"1.0.0",
-  "uuid":"11caff838c296a4958cfacba99402296",
-  "sdkVersion":"1",
-  "keywords":[
+  "name": "hello_world",
+  "author": "Professional programmer",
+  "version": "1.0.0",
+  "uuid": "11caff838c296a4958cfacba99402296",
+  "sdkVersion": "1",
+  "keywords": [
     "period-app"
   ],
-  "watchapp":{
+  "watchapp": {
     "watchface":false
   },
-  "resources":[
+  "resources": [
 
   ],
-  "dependencies":{
+  "dependencies": {
     
   }
 }
